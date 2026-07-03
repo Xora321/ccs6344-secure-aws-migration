@@ -1,0 +1,4 @@
+# Copy this file to terraform.tfvars and fill in real values.
+# NEVER commit terraform.tfvars (contains password) to GitHub - it's in .gitignore.
+
+db_password = "ChangeMe123!StrongPassword"
